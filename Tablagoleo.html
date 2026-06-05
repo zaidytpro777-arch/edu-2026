@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabla de Goleo - Astros del Gol 🌌⚽</title>
+    <!-- Bootstrap 5.3.3 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <style>
+        /* Estilo Galáctico / Espacial Deep Cosmic */
+        body {
+            background: radial-gradient(circle at center, #1a103c 0%, #0b061f 100%);
+            color: #e2dbf0;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            min-height: 100vh;
+        }
+
+        /* Barra de navegación espacial translúcida horizontal */
+        .cosmic-nav-container {
+            background-color: rgba(15, 8, 38, 0.85);
+            backdrop-filter: blur(10px);
+            border-bottom: 2px solid #673ab7;
+            box-shadow: 0 4px 20px rgba(103, 58, 183, 0.3);
+        }
+
+        .navbar-brand {
+            font-weight: 800;
+        }
+
+        /* Botones del menú con luces de neón */
+        .cosmic-nav-container .btn-outline-cosmic {
+            color: #b39ddb;
+            border-color: #5e35b1;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .cosmic-nav-container .btn-outline-cosmic:hover, 
+        .cosmic-nav-container .btn-outline-cosmic.active {
+            background-color: #673ab7 !important;
+            border-color: #b39ddb !important;
+            color: #ffffff !important;
+            box-shadow: 0 0 15px rgba(179, 157, 219, 0.6);
+        }
+
+        /* Personalización del botón de hamburguesa en móvil */
+        .custom-toggler {
+            border-color: rgba(179, 157, 219, 0.4) !important;
+            padding: 6px 10px;
+        }
+
+        .custom-toggler .navbar-toggler-icon {
+            filter: invert(90%) sepia(10%) hue-rotate(240deg) brightness(95%);
+        }
+
+        /* Títulos estelares */
+        .text-cosmic-title {
+            color: #e1bee7;
+            font-weight: 800;
+            text-shadow: 0 0 12px rgba(171, 71, 188, 0.6);
+        }
+
+        /* Tarjetas de los Líderes del Gol */
+        .scorer-card {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(179, 157, 219, 0.2);
+            border-radius: 20px;
+            backdrop-filter: blur(8px);
+            transition: all 0.3s ease;
+        }
+
+        .scorer-card:hover {
+            transform: translateY(-5px);
+            border-color: #f48fb1;
+            box-shadow: 0 0 20px rgba(244, 143, 177, 0.3);
+        }
+
+        /* Contador de Goles Neón */
+        .goals-badge {
+            background: linear-gradient(135deg, #ec407a 0%, #a21caf 100%);
+            color: white;
+            font-weight: 800;
+            padding: 6px 16px;
+            border-radius: 50px;
+            box-shadow: 0 0 10px rgba(236, 64, 122, 0.5);
+            display: inline-block;
+        }
+
+        /* Tabla Espacial de Posiciones */
+        .cosmic-table {
+            background: rgba(255, 255, 255, 0.02) !important;
+            border: 1px solid rgba(179, 157, 219, 0.15);
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        .cosmic-table th {
+            background-color: rgba(103, 58, 183, 0.3) !important;
+            color: #f48fb1 !important;
+            font-weight: 700;
+            border-bottom: 2px solid #673ab7 !important;
+        }
+
+        .cosmic-table td {
+            color: #e2dbf0 !important;
+            background-color: transparent !important;
+            border-bottom: 1px solid rgba(179, 157, 219, 0.1) !important;
+            vertical-align: middle;
+        }
+
+        .cosmic-table tr:hover td {
+            background-color: rgba(179, 157, 219, 0.05) !important;
+        }
+
+        @media (max-width: 991.98px) {
+            .navbar-nav {
+                padding-top: 10px;
+            }
+            .navbar-nav .nav-item {
+                margin-bottom: 5px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Barra de Navegación Galáctica Horizontal -->
+    <nav class="navbar navbar-expand-lg cosmic-nav-container sticky-top py-3">
+        <div class="container">
+            <a class="navbar-brand text-cosmic-title fs-4" href="index.html">Fermundial 2026 🌌</a>
+            
+            <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavCosmic" aria-controls="navbarNavCosmic" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNavCosmic">
+                <ul class="navbar-nav gap-2 mt-3 mt-lg-0">
+                    <li class="nav-item">
+                        <a href="index.html" class="btn btn-outline-cosmic w-100 px-3 py-2">Inicio ✨</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="grupos.html" class="btn btn-outline-cosmic w-100 px-3 py-2">Grupos 🎀</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Copas.html" class="btn btn-outline-cosmic w-100 px-3 py-2">Copas 🏆</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Hora.html" class="btn btn-outline-cosmic w-100 px-3 py-2">Horarios ⏰</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="NuevasSelecciones.html" class="btn btn-outline-cosmic w-100 px-3 py-2">Nuevas Selecciones ☄️</a>
+                    </li>
+                    <li class="nav-item">
+                        <!-- Botón Goleo Activo en esta página -->
+                        <a href="Tablagoleo.html" class="btn btn-outline-cosmic active w-100 px-3 py-2">Goleo ⚽</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Encabezado de la Sección -->
+    <header class="container my-5 text-center">
+        <h1 class="display-4 text-cosmic-title">⚽ Tabla de Goleo Estelar ⚽</h1>
+        <p class="lead text-white-50">Los máximos artilleros del torneo que están rompiendo las redes a la velocidad de la luz.</p>
+    </header>
+
+    <!-- Sección de Líderes Destacados (Podio) -->
+    <main class="container my-5" style="max-width: 950px;">
+        
+        <h2 class="text-cosmic-title h3 mb-4 text-center text-md-start">⭐ Los Astros de la Bota de Oro</h2>
+        
+        <div class="row row-cols-1 row-cols-md-3 g-4 mb-5">
+            <!-- 1er Lugar -->
+            <div class="col">
+                <div class="scorer-card h-100 p-4 text-center d-flex flex-column justify-content-between">
+                    <div>
+                        <div class="mb-3">
+                            <span class="goals-badge">🚀 5 Goles</span>
+                        </div>
+                        <h3 class="text-white h5 mb-1">Kylian Mbappé</h3>
+                        <p class="text-white-50 small mb-0">Francia 🇫🇷</p>
+                    </div>
+                    <div class="text-muted small mt-3">Posición: Delantero</div>
+                </div>
+            </div>
+
+            <!-- 2do Lugar -->
+            <div class="col">
+                <div class="scorer-card h-100 p-4 text-center d-flex flex-column justify-content-between">
+                    <div>
+                        <div class="mb-3">
+                            <span class="goals-badge" style="background: linear-gradient(135deg, #7b1fa2 0%, #4a148c 100%);">☄️ 4 Goles</span>
+                        </div>
+                        <h3 class="text-white h5 mb-1">Santiago Giménez</h3>
+                        <p class="text-white-50 small mb-0">México 🇲🇽</p>
+                    </div>
+                    <div class="text-muted small mt-3">Posición: Delantero</div>
+                </div>
+            </div>
+
+            <!-- 3er Lugar -->
+            <div class="col">
+                <div class="scorer-card h-100 p-4 text-center d-flex flex-column justify-content-between">
+                    <div>
+                        <div class="mb-3">
+                            <span class="goals-badge" style="background: linear-gradient(135deg, #7b1fa2 0%, #4a148c 100%);">☄️ 4 Goles</span>
+                        </div>
+                        <h3 class="text-white h5 mb-1">Erling Haaland</h3>
+                        <p class="text-white-50 small mb-0">Noruega 🇳🇴</p>
+                    </div>
+                    <div class="text-muted small mt-3">Posición: Delantero</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tabla General de Goleadores -->
+        <h2 class="text-cosmic-title h3 mb-4 text-center text-md-start">📊 Clasificación General de Anotadores</h2>
+        
+        <div class="table-responsive cosmic-table mb-5">
+            <table class="table table-dark table-hover mb-0">
+                <thead>
+                    <tr>
+                        <th scope="col" class="ps-4 text-center" style="width: 80px;">Pos</th>
+                        <th scope="col">Jugador</th>
+                        <th scope="col">Selección</th>
+                        <th scope="col" class="text-center">Goles</th>
+                        <th scope="col" class="text-center">Asistencias</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="text-center fw-bold text-muted ps-4">4</td>
+                        <td class="fw-bold">Vinícius Júnior</td>
+                        <td>Brasil 🇧🇷</td>
+                        <td class="text-center text-info fw-bold">3</td>
+                        <td class="text-center small text-white-50">2</td>
+                    </tr>
+                    <tr>
+                        <td class="text-center fw-bold text-muted ps-4">5</td>
+                        <td class="fw-bold">Lionel Messi</td>
+                        <td>Argentina 🇦🇷</td>
+                        <td class="text-center text-info fw-bold">3</td>
+                        <td class="text-center small text-white-50">1</td>
+                    </tr>
+                    <tr>
+                        <td class="text-center fw-bold text-muted ps-4">6</td>
+                        <td class="fw-bold">Harry Kane</td>
+                        <td>Inglaterra 🏴󠁧󠁢󠁥󠁮󠁧󠁿</td>
+                        <td class="text-center text-info fw-bold">2</td>
+                        <td class="text-center small text-white-50">3</td>
+                    </tr>
+                    <tr>
+                        <td class="text-center fw-bold text-muted ps-4">7</td>
+                        <td class="fw-bold">Jude Bellingham</td>
+                        <td>Inglaterra 🏴󠁧󠁢󠁥󠁮󠁧󠁿</td>
+                        <td class="text-center text-info fw-bold">2</td>
+                        <td class="text-center small text-white-50">1</td>
+                    </tr>
+                    <tr>
+                        <td class="text-center fw-bold text-muted ps-4">8</td>
+                        <td class="fw-bold">Luis Díaz</td>
+                        <td>Colombia 🇨🇴</td>
+                        <td class="text-center text-info fw-bold">2</td>
+                        <td class="text-center small text-white-50">0</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </main>
+
+    <!-- Footer Galáctico -->
+    <footer class="text-center py-4 mt-5 border-top border-secondary border-opacity-25">
+        <p class="mb-0 text-muted small">✨ © 2026 - Creado en los confines de la carpeta Juan2026 ✨</p>
+    </footer>
+
+    <!-- JS de Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>

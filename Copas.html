@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historial de Copas - Imperio de Campeones 🌌🏆</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <style>
+        body {
+            background: radial-gradient(circle at center, #1a103c 0%, #0b061f 100%);
+            color: #e2dbf0;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            min-height: 100vh;
+        }
+
+        .cosmic-nav-container {
+            background-color: rgba(15, 8, 38, 0.85);
+            backdrop-filter: blur(10px);
+            border-bottom: 2px solid #673ab7;
+            box-shadow: 0 4px 20px rgba(103, 58, 183, 0.3);
+        }
+
+        .navbar-brand {
+            font-weight: 800;
+        }
+
+        .cosmic-nav-container .btn-outline-cosmic {
+            color: #b39ddb;
+            border-color: #5e35b1;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .cosmic-nav-container .btn-outline-cosmic:hover, 
+        .cosmic-nav-container .btn-outline-cosmic.active {
+            background-color: #673ab7 !important;
+            border-color: #b39ddb !important;
+            color: #ffffff !important;
+            box-shadow: 0 0 15px rgba(179, 157, 219, 0.6);
+        }
+
+        .custom-toggler {
+            border-color: rgba(179, 157, 219, 0.4) !important;
+            padding: 6px 10px;
+        }
+
+        .custom-toggler .navbar-toggler-icon {
+            filter: invert(90%) sepia(10%) hue-rotate(240deg) brightness(95%);
+        }
+
+        /* Títulos estelares */
+        .text-cosmic-title {
+            color: #e1bee7;
+            font-weight: 800;
+            text-shadow: 0 0 12px rgba(171, 71, 188, 0.6);
+        }
+
+        .champion-card {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 215, 0, 0.2); 
+            border-radius: 20px;
+            backdrop-filter: blur(8px);
+            transition: all 0.3s ease;
+        }
+
+        .champion-card:hover {
+            transform: translateY(-5px);
+            border-color: #ffd700;
+            box-shadow: 0 0 25px rgba(255, 215, 0, 0.25);
+        }
+
+        .trophy-badge {
+            background: linear-gradient(135deg, #ffd700 0%, #ffa000 100%);
+            color: #1a103c;
+            font-weight: 800;
+            padding: 8px 16px;
+            border-radius: 50px;
+            box-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+            display: inline-block;
+        }
+
+        .cosmic-table {
+            background: rgba(255, 255, 255, 0.02) !important;
+            border: 1px solid rgba(179, 157, 219, 0.15);
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        .cosmic-table th {
+            background-color: rgba(103, 58, 183, 0.3) !important;
+            color: #f48fb1 !important;
+            font-weight: 700;
+            border-bottom: 2px solid #673ab7 !important;
+        }
+
+        .cosmic-table td {
+            color: #e2dbf0 !important;
+            background-color: transparent !important;
+            border-bottom: 1px solid rgba(179, 157, 219, 0.1) !important;
+            vertical-align: middle;
+        }
+
+        .cosmic-table tr:hover td {
+            background-color: rgba(179, 157, 219, 0.05) !important;
+        }
+
+        @media (max-width: 991.98px) {
+            .navbar-nav {
+                padding-top: 10px;
+            }
+            .navbar-nav .nav-item {
+                margin-bottom: 5px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg cosmic-nav-container sticky-top py-3">
+        <div class="container">
+            <a class="navbar-brand text-cosmic-title fs-4" href="index.html">Fermundial 2026 🌌</a>
+            
+            <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavCosmic" aria-controls="navbarNavCosmic" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNavCosmic">
+                <ul class="navbar-nav gap-2 mt-3 mt-lg-0">
+                    <li class="nav-item">
+                        <a href="index.html" class="btn btn-outline-cosmic w-100 px-3 py-2">Inicio ✨</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="grupos.html" class="btn btn-outline-cosmic w-100 px-3 py-2">Grupos 🎀</a>
+                    </li>
+                    <li class="nav-item">
+                        <!-- Botón Copas Activo en esta página -->
+                        <a href="Copas.html" class="btn btn-outline-cosmic active w-100 px-3 py-2">Copas 🏆</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Hora.html" class="btn btn-outline-cosmic w-100 px-3 py-2">Horarios ⏰</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="NuevasSelecciones.html" class="btn btn-outline-cosmic w-100 px-3 py-2">Nuevas Selecciones ☄️</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Tablagoleo.html" class="btn btn-outline-cosmic w-100 px-3 py-2">Goleo ⚽</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="container my-5 text-center">
+        <h1 class="display-4 text-cosmic-title">🏆 Salón de Reyes de la Copa del Mundo 🏆</h1>
+        <p class="lead text-white-50">Un repaso por las dinastías más ganadoras e históricas en toda la trayectoria del planeta fútbol.</p>
+    </header>
+
+    <main class="container my-5" style="max-width: 950px;">
+        
+        <h2 class="text-cosmic-title h3 mb-4 text-center text-md-start">⭐ Los Reyes del Cosmos (Máximos Ganadores)</h2>
+        
+        <div class="row row-cols-1 row-cols-md-3 g-4 mb-5">
+            <!-- 1er Lugar: Brasil -->
+            <div class="col">
+                <div class="champion-card h-100 p-4 text-center d-flex flex-column justify-content-between">
+                    <div>
+                        <div class="mb-3">
+                            <span class="trophy-badge">🏆 5 Copas</span>
+                        </div>
+                        <h3 class="text-white h4 mb-2">Brasil 🇧🇷</h3>
+                        <p class="text-white-50 small">El único pentacampeón. El "Joga Bonito" domina el espacio exterior como la selección con más estrellas bordadas en su escudo.</p>
+                    </div>
+                    <div class="text-muted small mt-2">Último título: 2002</div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="champion-card h-100 p-4 text-center d-flex flex-column justify-content-between">
+                    <div>
+                        <div class="mb-3">
+                            <span class="trophy-badge" style="background: linear-gradient(135deg, #e0e0e0 0%, #9e9e9e 100%);">🏆 4 Copas</span>
+                        </div>
+                        <h3 class="text-white h4 mb-2">Alemania 🇩🇪</h3>
+                        <p class="text-white-50 small">La maquinaria perfecta. Cuatro veces campeones mundiales demostrando una constancia y fuerza gravitacional indestructible.</p>
+                    </div>
+                    <div class="text-muted small mt-2">Último título: 2014</div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="champion-card h-100 p-4 text-center d-flex flex-column justify-content-between">
+                    <div>
+                        <div class="mb-3">
+                            <span class="trophy-badge" style="background: linear-gradient(135deg, #cd7f32 0%, #8d4f17 100%);">🏆 4 Copas</span>
+                        </div>
+                        <h3 class="text-white h4 mb-2">Italia 🇮🇹</h3>
+                        <p class="text-white-50 small">La "Azzurra" histórica. Empatados en el segundo puesto histórico con un cerrojo defensivo legendario que marcó épocas completas.</p>
+                    </div>
+                    <div class="text-muted small mt-2">Último título: 2006</div>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="text-cosmic-title h3 mb-4 text-center text-md-start">📊 Historial Completo de Títulos</h2>
+        
+        <div class="table-responsive cosmic-table mb-5">
+            <table class="table table-dark table-hover mb-0">
+                <thead>
+                    <tr>
+                        <th scope="col" class="ps-4">Selección</th>
+                        <th scope="col" class="text-center">Copas Ganadas</th>
+                        <th scope="col" class="text-center">Años de Gloria</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="fw-bold ps-4">Brasil 🇧🇷</td>
+                        <td class="text-center text-warning fw-bold">5</td>
+                        <td class="text-center small text-white-50">1958, 1962, 1970, 1994, 2002</td>
+                    </tr>
+                    <tr>
+                        <td class="fw-bold ps-4">Alemania 🇩🇪</td>
+                        <td class="text-center text-warning fw-bold">4</td>
+                        <td class="text-center small text-white-50">1954, 1974, 1990, 2014</td>
+                    </tr>
+                    <tr>
+                        <td class="fw-bold ps-4">Italia 🇮🇹</td>
+                        <td class="text-center text-warning fw-bold">4</td>
+                        <td class="text-center small text-white-50">1934, 1938, 1982, 2006</td>
+                    </tr>
+                    <tr>
+                        <td class="fw-bold ps-4">Argentina 🇦🇷</td>
+                        <td class="text-center text-warning fw-bold">3</td>
+                        <td class="text-center small text-white-50">1978, 1986, 2022</td>
+                    </tr>
+                    <tr>
+                        <td class="fw-bold ps-4">Francia 🇫🇷</td>
+                        <td class="text-center text-warning fw-bold">2</td>
+                        <td class="text-center small text-white-50">1998, 2018</td>
+                    </tr>
+                    <tr>
+                        <td class="fw-bold ps-4">Uruguay 🇺🇾</td>
+                        <td class="text-center text-warning fw-bold">2</td>
+                        <td class="text-center small text-white-50">1930, 1950</td>
+                    </tr>
+                    <tr>
+                        <td class="fw-bold ps-4">Inglaterra 🏴󠁧󠁢󠁥󠁮󠁧󠁿</td>
+                        <td class="text-center text-warning fw-bold">1</td>
+                        <td class="text-center small text-white-50">1966</td>
+                    </tr>
+                    <tr>
+                        <td class="fw-bold ps-4">España 🇪🇸</td>
+                        <td class="text-center text-warning fw-bold">1</td>
+                        <td class="text-center small text-white-50">2010</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
